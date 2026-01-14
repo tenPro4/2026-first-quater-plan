@@ -1,6 +1,6 @@
-- [ ] Create a simple module federation micro frontend —— 1 host 1 remote
+- [x] Create a simple module federation micro frontend —— 1 host 1 remote
   - [ ] Documentation
-- [ ] Create a identityserver4
+- [x] Create a identityserver4
   - [ ] Documentation
-- [ ] Learn and create a simple npm package with ci/cd capacity
+- [x] Learn and create a simple npm package with ci/cd capacity
   - [ ] Documentation
