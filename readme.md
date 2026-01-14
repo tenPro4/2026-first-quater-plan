@@ -10,3 +10,5 @@
   - [ ] Logic Procedure with identityserver4 PKCE
   - [ ] Plugin into the host platform
 - [ ] Dockerize IdentityServer4, host, remote and microservice
+...
+- [ ] Use Kubenetes managing containerized applications
