@@ -1,6 +1,12 @@
 - [x] Create a simple module federation micro frontend —— 1 host 1 remote
   - [ ] Documentation
-- [x] Create a identityserver4
+- [x] Create an identityserver4 server
   - [ ] Documentation
 - [x] Learn and create a simple npm package with ci/cd capacity
   - [ ] Documentation
+- [ ] Create a simple microservice and respective web application with MD setup
+  - [ ] Connect database with docker image
+  - [ ] CRUD Actions with interface
+  - [ ] Logic Procedure with identityserver4 PKCE
+  - [ ] Plugin into the host platform
+- [ ] Dockerize IdentityServer4, host, remote and microservice
